@@ -121,6 +121,11 @@ bool DebuggerPlugin::IsVisible()
 	return menu_element->IsVisible();
 }
 
+ElementDocument* DebuggerPlugin::GetDocument()
+{
+	return this->menu_element;
+}
+
 void DebuggerPlugin::Render()
 {
 	// Render the outlines of the debug context's elements.

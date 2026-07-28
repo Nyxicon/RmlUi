@@ -67,5 +67,14 @@ bool IsVisible()
 	return plugin->IsVisible();
 }
 
+ElementDocument* GetDocument()
+{
+	DebuggerPlugin* plugin = DebuggerPlugin::GetInstance();
+	if (plugin == nullptr)
+		return nullptr;
+
+	return plugin->GetDocument();
+}
+
 } // namespace Debugger
 } // namespace Rml

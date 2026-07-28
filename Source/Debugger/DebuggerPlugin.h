@@ -42,6 +42,10 @@ public:
 	/// @return True if the debugger is visible, false if not.
 	bool IsVisible();
 
+	/// Returns the debugger document.
+	/// @return The debugger's document, or nullptr if the debugger is not initialised.
+	ElementDocument* GetDocument();
+
 	/// Renders any debug elements in the debug context.
 	void Render();
 

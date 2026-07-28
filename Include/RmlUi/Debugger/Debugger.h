@@ -5,6 +5,7 @@
 namespace Rml {
 
 class Context;
+class ElementDocument;
 
 namespace Debugger {
 
@@ -30,6 +31,10 @@ namespace Debugger {
 	/// Returns the visibility of the debugger.
 	/// @return True if the debugger is visible, false if not.
 	RMLUIDEBUGGER_API bool IsVisible();
+
+	/// Returns the debugger document.
+	/// @return The debugger's document, or nullptr if the debugger is not initialised.
+	RMLUIDEBUGGER_API ElementDocument* GetDocument();
 
 } // namespace Debugger
 } // namespace Rml
